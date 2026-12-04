@@ -1,6 +1,9 @@
 Unreleased Changes
 ------------------
 
+5.3.0 (2026-12-04)
+------------------
+
 * Feature - Use `Aws.eager_load!` from `aws-sdk-core` when Rails eager loads the SDK.
 
 5.2.0 (2026-08-11)
